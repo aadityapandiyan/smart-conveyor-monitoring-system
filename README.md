@@ -2,6 +2,8 @@
 
 A real-time conveyor monitoring system built with Raspberry Pi, Python, and IR/vibration sensors.
 
+**Live demo:** https://aadityapandiyan.github.io/smart-conveyor-monitoring-system/
+
 ## Features
 - Jam detection
 - Misalignment detection
