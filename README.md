@@ -1,2 +1,15 @@
-# smart-conveyor-monitoring-system
-Raspberry Pi and Python system that detects conveyor jams, misalignment, and idle states using IR and vibration sensors, with alerts and a dashboard.
+# Smart Conveyor Monitoring System
+
+A real-time conveyor monitoring system built with Raspberry Pi, Python, and IR/vibration sensors.
+
+## Features
+- Jam detection
+- Misalignment detection
+- Idle-state detection
+- Alerts and a monitoring dashboard
+
+## Tech stack
+Python · Raspberry Pi · IR sensors · Vibration sensors
+
+## About
+Built to monitor conveyor health in real time and surface problems early through alerts and a dashboard.
